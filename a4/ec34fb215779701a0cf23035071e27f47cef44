@@ -1,0 +1,39 @@
+.cursor-plugin/plugin.json
+  s_7b85a675b706e0::t_6e5d8179631031 1-22
+.gitignore
+  s_7b85a675b706e0::t_b51e122264368b 1-5
+LICENSE
+  s_7b85a675b706e0::t_8b3d6c0f15106d 1-21
+README.md
+  s_7b85a675b706e0::t_980a897c000585 1-35
+hooks/hooks.json
+  s_7b85a675b706e0::t_11a2a4e94fb3db 1-15
+hooks/note-capture.sh
+  s_7b85a675b706e0::t_b918f405147cfb 1-9
+mcp.json
+  s_7b85a675b706e0::t_42691b6066ad6e 1-8
+mcp/capture.mjs
+  s_7b85a675b706e0::t_7209a1d1a98075 1-47
+mcp/lib.mjs
+  s_7b85a675b706e0::t_a8c93d54d670a0 1-163
+mcp/run-server.sh
+  s_7b85a675b706e0::t_91cc0037d02f62 1-9
+mcp/server.mjs
+  s_7b85a675b706e0::t_e5807ae9c0ebbf 1-192
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "a4ec34fb215779701a0cf23035071e27f47cef44",
+  "prompts": {},
+  "sessions": {
+    "s_7b85a675b706e0": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d4c2bbdb-00cc-436b-8f4c-95660d463e2f",
+        "model": "unknown"
+      },
+      "human_author": "Kenan Sharifli <kenansharifov400@gmail.com>"
+    }
+  }
+}
