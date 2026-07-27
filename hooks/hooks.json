@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeSubmitPrompt": [
+      {
+        "command": "./hooks/note-capture.sh"
+      }
+    ],
+    "afterAgentResponse": [
+      {
+        "command": "./hooks/note-capture.sh"
+      }
+    ]
+  }
+}

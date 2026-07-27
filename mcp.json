@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chat-notes": {
+      "command": "bash",
+      "args": ["./mcp/run-server.sh"]
+    }
+  }
+}

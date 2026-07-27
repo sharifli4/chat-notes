@@ -1,0 +1,22 @@
+{
+  "name": "chat-notes",
+  "displayName": "Chat Notes",
+  "description": "Opt-in conversation note capture via MCP tools and gated hooks",
+  "version": "1.0.0",
+  "author": {
+    "name": "Kenan Sharifli",
+    "email": "sharifli.kenan@outlook.com"
+  },
+  "homepage": "https://github.com/sharifli4/chat-notes",
+  "repository": "https://github.com/sharifli4/chat-notes",
+  "license": "MIT",
+  "keywords": [
+    "notes",
+    "hooks",
+    "mcp",
+    "conversation",
+    "opt-in"
+  ],
+  "mcpServers": "./mcp.json",
+  "hooks": "./hooks/hooks.json"
+}
