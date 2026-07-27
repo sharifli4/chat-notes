@@ -1,0 +1,35 @@
+.cursor-plugin/marketplace.json
+  s_7b85a675b706e0::t_15d7eae9580d33 1-18
+.gitignore
+  s_7b85a675b706e0::t_4f1c01597471b5 1-6,8-11,13-17
+README.md
+  s_7b85a675b706e0::t_64e9220ef849f2 3,5,7,9,11-13,15-17,19,21,23-25,27,29,31-32
+docs/add-a-plugin.md
+  s_7b85a675b706e0::t_05c42c454f0e42 1-76
+plugins/chat-notes/.cursor-plugin/plugin.json
+  s_7b85a675b706e0::t_d10a89b6f8c65c 5,13-14
+plugins/chat-notes/README.md
+  s_7b85a675b706e0::t_6fa225eed0c98d 1-30
+plugins/chat-notes/assets/logo.svg
+  s_7b85a675b706e0::t_2d97f8568c9a98 1-12
+plugins/chat-notes/hooks/hooks.json
+  s_7b85a675b706e0::t_6e9e32cf8c8117 6,11
+scripts/validate-template.mjs
+  s_7b85a675b706e0::t_089929a05046f2 1-381
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "92084ff270c5bafd0e922d54ec7dd5fd6c8c1bf6",
+  "prompts": {},
+  "sessions": {
+    "s_7b85a675b706e0": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d4c2bbdb-00cc-436b-8f4c-95660d463e2f",
+        "model": "unknown"
+      },
+      "human_author": "Kenan Sharifli <kenansharifov400@gmail.com>"
+    }
+  }
+}
