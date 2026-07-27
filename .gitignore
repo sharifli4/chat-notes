@@ -1,5 +1,17 @@
-node_modules/
-npm-debug.log*
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# OS and editor
 .DS_Store
+*.swp
+*.swo
+
+# Logs and temp
 *.log
-.cursor/chat-notes/
+tmp/
+temp/
+
+# Plugin runtime
+node_modules/

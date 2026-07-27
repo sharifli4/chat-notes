@@ -3,12 +3,12 @@
   "hooks": {
     "beforeSubmitPrompt": [
       {
-        "command": "./hooks/note-capture.sh"
+        "command": "./scripts/note-capture.sh"
       }
     ],
     "afterAgentResponse": [
       {
-        "command": "./hooks/note-capture.sh"
+        "command": "./scripts/note-capture.sh"
       }
     ]
   }

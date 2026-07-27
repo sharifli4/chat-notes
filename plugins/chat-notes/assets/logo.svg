@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Chat Notes Logo</title>
+  <desc id="desc">Notebook and chat bubble mark for the Chat Notes plugin.</desc>
+  <rect width="128" height="128" rx="20" fill="#0F172A" />
+  <rect x="24" y="22" width="64" height="84" rx="8" fill="#F8FAFC" />
+  <rect x="34" y="36" width="44" height="6" rx="3" fill="#94A3B8" />
+  <rect x="34" y="50" width="44" height="6" rx="3" fill="#94A3B8" />
+  <rect x="34" y="64" width="28" height="6" rx="3" fill="#94A3B8" />
+  <path d="M78 70c14 0 26 8 26 22v8H70c0-12-6-20-16-24 8-2 16-4 24-6z" fill="#2563EB" />
+  <circle cx="90" cy="88" r="3" fill="#E2E8F0" />
+  <circle cx="100" cy="88" r="3" fill="#E2E8F0" />
+</svg>

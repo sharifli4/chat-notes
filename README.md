@@ -1,35 +1,32 @@
 # Chat Notes
 
-Opt-in Cursor plugin that captures conversation notes with **MCP tools** and **gated hooks**.
+Cursor Marketplace plugin repository based on the [Cursor plugin template](https://github.com/cursor/plugin-template).
 
-Capture stays off until you call `notes_start`. Disable with `notes_stop`, or uninstall the plugin to remove tools and hooks entirely.
+## Plugins
 
-## Install
+- **chat-notes**: Opt-in conversation note capture via MCP tools and gated hooks
 
-1. Install from the [Cursor Marketplace](https://cursor.com/marketplace) (after listing), **or**
-2. Clone into `~/.cursor/plugins/local/chat-notes` and reload Cursor
+## Getting started
 
-## Tools
+1. Review `.cursor-plugin/marketplace.json`
+2. Customize `plugins/chat-notes/.cursor-plugin/plugin.json`
+3. Validate:
 
-| Tool | Description |
-| --- | --- |
-| `notes_start` | Enable capture (optional `conversation_id`) |
-| `notes_stop` | Disable capture |
-| `notes_status` | Show enabled state and notes file path |
-| `notes_read` | Read markdown notes (`limit`, `tail` optional) |
-| `notes_clear` | Clear the notes file (does not disable capture) |
+```bash
+node scripts/validate-template.mjs
+```
 
-## How it works
+## Local install
 
-1. Call `notes_start` (optionally with a `conversation_id`).
-2. While enabled, hooks append user prompts (`beforeSubmitPrompt`) and assistant replies (`afterAgentResponse`) to markdown under `~/.cursor/chat-notes/`.
-3. Call `notes_stop` to pause capture.
+Symlink the plugin folder into Cursor local plugins:
 
-## Requirements
+```bash
+ln -s "$(pwd)/plugins/chat-notes" ~/.cursor/plugins/local/chat-notes
+```
 
-- Cursor with plugins + MCP support
-- Node.js on `PATH`
+Then reload Cursor.
 
-## License
+## Submission
 
-MIT
+1. Ensure `node scripts/validate-template.mjs` passes
+2. Submit `https://github.com/sharifli4/chat-notes` at [cursor.com/marketplace/publish](https://cursor.com/marketplace/publish)

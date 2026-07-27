@@ -1,0 +1,18 @@
+{
+  "name": "chat-notes-marketplace",
+  "owner": {
+    "name": "Kenan Sharifli",
+    "email": "sharifli.kenan@outlook.com"
+  },
+  "metadata": {
+    "description": "Opt-in conversation note capture for Cursor",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "chat-notes",
+      "source": "./plugins/chat-notes",
+      "description": "Opt-in conversation note capture via MCP tools and gated hooks"
+    }
+  ]
+}
