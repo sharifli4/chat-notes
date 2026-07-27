@@ -1,0 +1,21 @@
+plugins/chat-notes/README.md
+  s_7b85a675b706e0::t_83feeb3631aa4a 7-25
+README.md
+  s_7b85a675b706e0::t_d9e8c99c588a3c 29-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "bc6849bc8efe9bcfa38e69856b19f8e527717057",
+  "prompts": {},
+  "sessions": {
+    "s_7b85a675b706e0": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d4c2bbdb-00cc-436b-8f4c-95660d463e2f",
+        "model": "grok-4.5"
+      },
+      "human_author": "Kenan Sharifli <kenansharifov400@gmail.com>"
+    }
+  }
+}
