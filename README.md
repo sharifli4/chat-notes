@@ -26,6 +26,15 @@ ln -s "$(pwd)/plugins/chat-notes" ~/.cursor/plugins/local/chat-notes
 
 Then reload Cursor.
 
+## Start chat notes
+
+1. Enable the **chat-notes** MCP server in **Customize**, then reload if needed.
+2. In Agent chat, say `Start chat notes` (agent calls `notes_start`).
+3. Continue the conversation; notes append under `~/.cursor/chat-notes/`.
+4. Say `Stop chat notes` when done (agent calls `notes_stop`).
+
+See [`plugins/chat-notes/README.md`](plugins/chat-notes/README.md) for full tool usage.
+
 ## Submission
 
 1. Ensure `node scripts/validate-template.mjs` passes
